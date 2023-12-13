@@ -2,6 +2,7 @@
 """
 5-main
 """
+import utils.session
 island_perimeter = __import__('5-island_perimeter').island_perimeter
 
 if __name__ == "__main__":
